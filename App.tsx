@@ -1,5 +1,6 @@
 
 import React, { useState, useCallback, useRef } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import FlyerPreview from './components/FlyerPreview';
 import ImageEditor from './components/ImageEditor';
 import { DEFAULT_FLYER_DATA, DEFAULT_THEME } from './constants';
@@ -243,6 +244,8 @@ const App: React.FC = () => {
           }
         }
       `}</style>
+
+      <Analytics />
     </div>
   );
 };
